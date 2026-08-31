@@ -93,9 +93,10 @@ Through this project, I practiced:
 * Testing database constraints
 
 ** DATA:
+
 <img width="1231" height="845" alt="Screenshot 2026-08-31 161405" src="https://github.com/user-attachments/assets/36cf55a7-ce7a-4088-93b4-b427e7ad2f73" />
 
 ** DATA:
+
 <img width="650" height="586" alt="Screenshot 2026-08-31 162201" src="https://github.com/user-attachments/assets/882fd3a1-5d19-445e-a6f8-ecfb6d1df2f1" />
----
-⭐ If you find this project useful, feel free to explore the repository and connect with me!
+
